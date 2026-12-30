@@ -117,7 +117,7 @@ The two shoulder servos push the same joint. Test them separately, off the arm, 
 
 - Board by **siddhupant**
 - The robot arm artwork on the back was made with an AI image tool
-- Robotic arm by **LimpSquid** on Thingiverse, licensed CC BY-NC. The arm files are not included here:
+- Robotic arm by **LimpSquid** on Thingiverse, licensed CC BY-NC. Refer to these pages for the files and the robotic arm this PCB was designed for(all done by **LimpSquid**):
   [gripper](https://www.thingiverse.com/thing:1748596),
   [turntable](https://www.thingiverse.com/thing:1750025),
   [arm](https://www.thingiverse.com/thing:1838120)
